@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'SF Distant Galaxy';
-  src: local('SF Distant Galaxy'), url(fonts/SF\ Distant\ Galaxy.ttf), format('ttf');
+  src: local('SF Distant Galaxy'), url(fonts/SF\ Distant\ Galaxy.ttf) format('truetype');
 }
 
 body {
@@ -9,26 +9,33 @@ body {
   font-family: 'SF Distant Galaxy';
 }
 
+/* TITULO */
 #heading {
   position: fixed;
   width: 100%;
   padding: 32px;
+  text-align: center; /* centra el texto */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centra horizontalmente */
 }
 
+/* LINEA */
 .border {
-  background: linear-gradient(90deg, gray, 90%, black);
+  background: linear-gradient(90deg, gray, black);
   height: 2px;
   width: 80vw;
-  margin-top: 4px;
+  margin-top: 8px;
 }
 
 h1 {
   color: rgb(215, 215, 215);
   font-size: 4em;
-  margin: 0px;
+  margin: 0;
   font-weight: 100;
 }
 
+/* PROGRESS */
 #progress-container {
   position: fixed;
   width: 100%;
@@ -41,4 +48,16 @@ h1 {
 #progress {
   font-size: 3em;
   color: white;
+}
+
+/* FOOTER */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  color: rgb(180,180,180);
+  font-size: 0.9em;
+  background: rgba(0,0,0,0.5);
 }
